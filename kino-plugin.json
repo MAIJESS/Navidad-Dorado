@@ -1,7 +1,7 @@
 {
   "id": "theme-navidad-dorada",
   "name": "Navidad Dorada",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "apiVersion": 18,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -86,55 +86,19 @@
         "buttonShape": "circle"
       },
       "logo": {
-        "wordmark": {
-          "size": [
-            180,
-            44
-          ],
+        "decor": {
           "paths": [
             {
-              "d": "M22 2 L34 18 H27 L38 32 H6 L17 18 H10 Z",
-              "fill": "accent"
-            },
-            {
-              "d": "M18 32 H26 V42 H18 Z",
-              "fill": "#8A5A2B"
-            },
-            {
-              "d": "M52 10 H62 V20 L74 10 H86 L70 24 L88 38 H74 L62 27 V38 H52 Z",
-              "fill": "textPrimary"
-            },
-            {
-              "d": "M94 10 H104 V38 H94 Z",
-              "fill": "textPrimary"
-            },
-            {
-              "d": "M112 38 V10 H122 L136 28 V10 H146 V38 H136 L122 20 V38 Z",
-              "fill": "textPrimary"
-            },
-            {
-              "d": "M158 10 H172 V18 H166 V30 H172 V38 H158 V30 H152 V18 H158 Z",
-              "fill": "accent"
-            }
-          ]
-        },
-        "mark": {
-          "size": [
-            44,
-            44
-          ],
-          "paths": [
-            {
-              "d": "M22 2 L32 15 H26 L37 28 H7 L18 15 H12 Z",
-              "fill": "accent"
-            },
-            {
-              "d": "M18 28 H26 V40 H18 Z",
-              "fill": "#8A5A2B"
-            },
-            {
-              "d": "M22 6 L24 11 L29 11 L25 14 L27 19 L22 16 L17 19 L19 14 L15 11 L20 11 Z",
+              "d": "M-72 -92 Q-55 -190 38 -198 Q102 -202 96 -158 Q92 -122 58 -95 Z",
               "fill": "#E50914"
+            },
+            {
+              "d": "M-86 -104 H86 V-72 H-86 Z",
+              "fill": "textPrimary"
+            },
+            {
+              "d": "M96 -176 L114 -158 L96 -140 L78 -158 Z",
+              "fill": "textPrimary"
             }
           ]
         }
