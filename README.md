@@ -1,4 +1,4 @@
-Navidad Dorada — Tema para Kino TV
+#Navidad Dorada — Tema para Kino TV
 Tema oscuro navideño para toda la app: fondo pino profundo en degradado, acento dorado, superficies verdes, bordes dorados sutiles, esquinas redondeadas, reproductor con botones circulares más grandes y logo vectorial propio (pino + KINO).
 
 Compatibilidad
